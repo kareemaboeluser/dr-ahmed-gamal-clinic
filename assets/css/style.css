@@ -197,3 +197,10 @@ body{padding-top:26px}
 
 /* qa-mono */
 .tbl__head.mono{font-family:Rubik, "IBM Plex Sans Arabic", system-ui, sans-serif!important}
+
+/* typography override (moved out of the font stylesheet) */
+.hero__h.in{letter-spacing:normal!important}
+.mask{letter-spacing:normal!important}
+.h2.reveal{letter-spacing:normal!important}
+.tbl__head.mono{letter-spacing:normal!important}
+.cta__h.reveal{letter-spacing:normal!important}

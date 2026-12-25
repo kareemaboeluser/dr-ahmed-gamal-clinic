@@ -5,7 +5,7 @@
   var $$ = function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
 
   var bar=$('#bar'), prog=$('#bar') && $('#bar').querySelector('#bar');
-  var pbar=document.getElementById('bar');
+  var pbar=document.getElementById('progBar');
   function onScroll(){
     var h=document.documentElement.scrollHeight-innerHeight;
     if(pbar) pbar.style.transform='scaleX('+Math.min(h>0?scrollY/h:0,1)+')';
